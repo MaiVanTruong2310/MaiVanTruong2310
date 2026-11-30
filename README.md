@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=AI%20Engineer%20in%20Training&fontColor=ffffff&fontSize=38&fontAlignY=40&desc=LLM%20Agents%20%C2%B7%20Computer%20Vision%20%C2%B7%20MLOps&descSize=16&descAlignY=62" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1f3a4d&height=170&section=header&text=AI%20Engineer%20in%20Training&fontColor=ffffff&fontSize=38&fontAlignY=40&desc=LLM%20Agents%20%C2%B7%20Computer%20Vision%20%C2%B7%20MLOps&descSize=16&descAlignY=62" alt="header" />
 
 **Building AI systems that actually run**: from data and models to evaluation and deployment.
 
@@ -36,4 +36,4 @@ Local-first password vault with AES-256 encryption, offline on-device ArcFace fa
 <img alt="Contribution snake" src="https://raw.githubusercontent.com/MaiVanTruong2310/MaiVanTruong2310/output/github-snake.svg" width="100%">
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=90&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1f3a4d&height=90&section=footer" width="100%" alt="footer" />
